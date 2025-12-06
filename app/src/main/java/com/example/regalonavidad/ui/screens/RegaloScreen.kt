@@ -42,7 +42,7 @@ fun RegaloScreen(
         verticalArrangement = Arrangement.Center
     ){
         Text(
-            text= if(isWrapped) "¡Tienes un regalo Evelyn vv!" else "¡Sorpresa!",
+            text= if(isWrapped) "¡Tienes un regalo Evelyn!" else "¡Sorpresa!",
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.padding(bottom = 32.dp)
