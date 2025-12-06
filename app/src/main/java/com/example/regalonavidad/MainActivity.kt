@@ -23,7 +23,7 @@ class MainActivity : ComponentActivity() {
             RegaloNavidadTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Box(modifier = Modifier.padding(innerPadding)) {
-                        RegaloScreen(idImagen = R.drawable.navidad)
+                        RegaloScreen(idImagen = R.drawable.gati)
                     }
                 }
             }
